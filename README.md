@@ -5,6 +5,8 @@ A lightweight, dark-mode Windows 10/11 desktop controller for **Equalizer APO** 
 Designed specifically for studio headphones and external USB audio interfaces (e.g., *Beyerdynamic DT 990 Pro 250Ω* on a *Focusrite Scarlett 2i2*) where Windows hides native L/R balance sliders or 3.5mm-to-6.35mm adapters introduce slight channel imbalances.
 
 ---
+## 🤖 AI Disclosure
+This project was developed with AI assistance for Rust/Tauri boilerplate and biquad math, directed and tested on Windows 11 with Equalizer APO and a Focusrite Scarlett 2i2.
 
 ## ✨ Key Features
 
