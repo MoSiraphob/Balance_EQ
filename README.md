@@ -1,4 +1,3 @@
-@'
 # 🎧 BalanceEQ — Modern L/R Balance & Parametric EQ for Equalizer APO
 
 A lightweight, dark-mode Windows 10/11 desktop controller for **Equalizer APO** built with **Tauri 2**, **Svelte 5**, **TypeScript**, and **Rust**.
