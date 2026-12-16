@@ -1,0 +1,15 @@
+# Node / SvelteKit
+node_modules/
+.svelte-kit/
+build/
+dist/
+
+# Rust / Tauri build artifacts (very large!)
+src-tauri/target/
+src-tauri/WixTools/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
